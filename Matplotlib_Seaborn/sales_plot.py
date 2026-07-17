@@ -15,9 +15,16 @@ total_sales_by_product = (sales_data.groupby('Product Category')['Total Revenue'
 #plt.title('Total Sales By Product')
 #plt.show()
 
-sales_trend = (sales_data.groupby('Date')['Total Revenue'].sum().reset_index())
-plt.plot(sales_trend['Date'],sales_trend['Total Revenue'])
-plt.xlabel('Date')
-plt.ylabel('Total Revenue')
-plt.title('Sales Trend Over Time')
+# sales_trend = (sales_data.groupby('Date')['Total Revenue'].sum().reset_index())
+# plt.plot(sales_trend['Date'],sales_trend['Total Revenue'])
+# plt.xlabel('Date')
+# plt.ylabel('Total Revenue')
+# plt.title('Sales Trend Over Time')
+# plt.show()
+
+
+x = [1,2,3,4]
+y = [3,2,1,3]
+plt.plot(x,y,linestyle = '--', marker = 'o')
+plt.grid(True)
 plt.show()
