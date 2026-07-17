@@ -16,6 +16,17 @@ tips = sns.load_dataset("tips")
 # plt.show()
 
 # Bar Plot
-sns.barplot(x='day',y='total_bill',data=tips)
-plt.title('Bar Plot of TOtal Bill by Day')
-plt.show()
+# sns.barplot(x='day',y='total_bill',data=tips)
+# plt.title('Bar Plot of TOtal Bill by Day')
+# plt.show()
+
+# Box Plot
+# sns.boxplot(x='day',y='total_bill',data=tips)
+# plt.title('Box Plot of TOtal Bill by Day')
+# plt.show()
+
+
+# Violin Plot
+# sns.violinplot(x='day',y='total_bill',data=tips)
+# plt.title('Violin Plot of TOtal Bill by Day')
+# plt.show()
