@@ -5,6 +5,17 @@ tips = sns.load_dataset("tips")
 # print(tips.head())
 # print(tips.tail())
 
-sns.scatterplot(x='total_bill',y='tip',data=tips)
-plt.title('Scatter Plot of Tota; Bill Vs Tip')
+# Scatter Plot
+# sns.scatterplot(x='total_bill',y='tip',data=tips)
+# plt.title('Scatter Plot of Tota; Bill Vs Tip')
+# plt.show()
+
+# Line Plot
+# sns.lineplot(x='size',y='total_bill',data=tips)
+# plt.title('Line Plot of Total Bill by Size')
+# plt.show()
+
+# Bar Plot
+sns.barplot(x='day',y='total_bill',data=tips)
+plt.title('Bar Plot of TOtal Bill by Day')
 plt.show()
