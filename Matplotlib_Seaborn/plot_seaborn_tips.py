@@ -30,3 +30,24 @@ tips = sns.load_dataset("tips")
 # sns.violinplot(x='day',y='total_bill',data=tips)
 # plt.title('Violin Plot of TOtal Bill by Day')
 # plt.show()
+
+
+# Histogram with a KDE Curve
+# sns.histplot( tips['total_bill'], bins=10, kde=True)
+# plt.title('Distribution of Total Bill')
+# plt.show()
+
+# Standalone KDE Plot
+# sns.kdeplot(data=tips, x = 'total_bill', fill=True)
+# plt.title("KDE Plot of Total Bill")
+# plt.show()
+
+
+# Histogram Vs KDE
+# sns.histplot(tips['total_bill'],bins=10,kde=True)
+# plt.title('Distribution of Total Bill')
+# plt.show()
+
+# Pair Plot - Many Relationships at Once
+sns.pairplot(tips)
+plt.show()
